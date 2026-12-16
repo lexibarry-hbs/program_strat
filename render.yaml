@@ -1,0 +1,28 @@
+# Render Blueprint: one web service plus one Postgres database.
+# In Render: New + > Blueprint, pick this repo, and Render creates both.
+services:
+  - type: web
+    name: foundry-bootcamp-calendar
+    runtime: node
+    plan: starter            # "free" works for a trial, but it sleeps after 15 minutes idle
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: foundry-calendar-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: TEAM_PASSWORD
+        sync: false          # Render asks you for this when you create the Blueprint
+      - key: ALLOWED_EMAIL_DOMAINS
+        value: hbs.edu
+
+databases:
+  - name: foundry-calendar-db
+    plan: basic-256mb        # "free" databases are deleted after 30 days
+    databaseName: foundry_calendar
