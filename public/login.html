@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign In · Bootcamp Calendar</title>
+<style>
+  :root{--bg:#F9FAFA;--card:#FFFFFF;--fg:#000;--muted:#525158;--line:#E3E5E8;--teal:#006085;--crimson:#A41034;color-scheme:light}
+  @media (prefers-color-scheme: dark){:root{--bg:#0C1A21;--card:#132A35;--fg:#F2F5F7;--muted:#A9B6BD;--line:#22404D;--teal:#5FB4D6;--crimson:#F07A97;color-scheme:dark}}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--fg);font:15px/1.45 Graphik,Arial,Helvetica,sans-serif;padding:24px 16px}
+  main{width:min(420px,100%);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px 28px}
+  h1{font-size:26px;line-height:1.15;margin:0 0 6px}
+  h1 em{font-style:normal;color:var(--crimson)}
+  p{margin:0 0 20px;color:var(--muted)}
+  form{display:grid;gap:14px}
+  label{display:grid;gap:5px;font-size:13px;font-weight:500;color:var(--muted)}
+  input{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+  input:focus{outline:2px solid var(--teal);outline-offset:0;border-color:var(--teal)}
+  button{font:600 15px Graphik,Arial,sans-serif;background:var(--teal);color:#fff;border:0;border-radius:10px;padding:12px 16px;cursor:pointer;margin-top:4px}
+  button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+  .err{background:#FBEDF0;color:#6b0a22;border-radius:8px;padding:10px 12px;font-size:14px;margin:0 0 16px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Bootcamp <em>Calendar</em></h1>
+  <p>Sign in to see and edit the Bootcamp calendar, emails, portal ops, send plan and speakers.</p>
+  <p class="err" id="err" hidden></p>
+  <form method="post" action="/login">
+    <label>Your name<input name="name" id="name" autocomplete="name" required maxlength="80" placeholder="e.g. Lexi Barry"></label>
+    <label>Work email<input name="email" id="email" type="email" autocomplete="email" required maxlength="160" placeholder="you@hbs.edu"></label>
+    <label>Team password<input name="password" id="password" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Sign In</button>
+  </form>
+</main>
+<script>
+  const msgs={password:"That password doesn't match. Check it with your team and try again.",domain:"Use your work email to sign in.",fields:"Add your name and a valid email.",wait:"Too many tries. Wait 10 minutes, then try again."};
+  const e=new URLSearchParams(location.search).get("e");
+  if(e&&msgs[e]){const el=document.getElementById("err");el.textContent=msgs[e];el.hidden=false}
+</script>
+</body>
+</html>
