@@ -1,0 +1,14 @@
+{
+  "kind": "Account notice",
+  "notes": "Automated since Nov 9 (FDRY-3526); the firm deadline and \"Missed the deadline?\" line went live Nov 13 (FDRY-3757). Same copy all three times. No change proposed in FDRY-3505. No email goes out when the window lapses. No reminder exists for organization-paid, guest, or member founders.",
+  "order": 20,
+  "phase": "decision",
+  "ref": "P4",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "Confirm your HBS Foundry Bootcamp Registration",
+  "title": "Payment reminder",
+  "trigger": "Automatic: Day 3, Day 7 and the last day of the payment window, 9:00 AM ET (self-pay, unpaid)",
+  "updatedAt": "2026-11-20T19:30:00.000Z"
+}

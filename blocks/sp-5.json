@@ -1,0 +1,22 @@
+{
+  "anchor": "date",
+  "date": "2026-12-09",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #5 · Expert prep · Week 2. Full copy, status and owner are in the Send plan tab. Highest-value prep email of the program. Keep it short and lead with the Learn course.",
+  "offset": 0,
+  "order": 150,
+  "phase": "inprogram",
+  "ref": "SP5",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 5,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Before Thursday: Read Professor Eisenmann's Customer Problem Content",
+  "title": "Eisenmann session prep",
+  "track": true,
+  "trigger": "The day before Professor Eisenmann's session",
+  "updatedAt": "2026-12-02T19:37:48.762Z",
+  "updatedBy": "u_a2g8XKKpNUXDJr4yb_9lHQ"
+}

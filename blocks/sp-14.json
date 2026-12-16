@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2027-01-21",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #14 · Recap · Week 6. Full copy, status and owner are in the Send plan tab.",
+  "offset": 0,
+  "order": 240,
+  "phase": "inprogram",
+  "ref": "SP14",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 14,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Start Your Pitch Deck Now",
+  "title": "Catalyst recap: start your pitch deck",
+  "track": true,
+  "trigger": "About 24 hours after the session",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

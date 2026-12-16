@@ -1,0 +1,26 @@
+{
+  "audience": [
+    "Early-stage"
+  ],
+  "contact": "Tom Eisennman",
+  "email": "teisennman@hbs.edu",
+  "format": [
+    "Hands-on workshop"
+  ],
+  "links": {
+    "deck": "",
+    "overview": "https://harvardbusiness-dtx.atlassian.net/wiki/spaces/FDRY/pages/2460352534/Lean+Experimentation+Customer+Discovery?atlOrigin=eyJpIjoiODNlYTBmMmU2NThiNDkzZDllNGVlMmQ1OTJiMzRlZWYiLCJwIjoiYyJ9",
+    "recap": ""
+  },
+  "name": "Tom Eisennman",
+  "notes": "",
+  "owner": "Lexi Barry",
+  "status": {
+    "bc6": "Scheduled",
+    "bc7": "Planning",
+    "cat2": "Not started",
+    "ed-2027-febmar": "Idea"
+  },
+  "topic": "Lean Experimentation + Customer Problem",
+  "updated": 1796915349304
+}

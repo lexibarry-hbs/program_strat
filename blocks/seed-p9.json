@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "",
+  "order": 30,
+  "phase": "apply",
+  "ref": "P9",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "Harvard Business School Foundry: Your Foundry Bootcamp application is withdrawn",
+  "title": "Application withdrawn",
+  "trigger": "Applicant withdraws while the application is in review"
+}

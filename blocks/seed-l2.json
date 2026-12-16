@@ -1,0 +1,17 @@
+{
+  "anchor": "kickoff",
+  "date": "",
+  "edition": "",
+  "kind": "Marketing",
+  "notes": "Public Bootcamp founders only. FDRY-3138 step 3.",
+  "offset": 14,
+  "order": 20,
+  "phase": "inprogram",
+  "ref": "L2",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Keep going: Eight weeks of great progress",
+  "title": "Keep going",
+  "trigger": "Stage 2 complete or Bootcamp day 14; no plan; more than 14 days of access left"
+}

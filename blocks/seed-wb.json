@@ -1,0 +1,13 @@
+{
+  "kind": "Marketing",
+  "notes": "About 461 founders whose access ended.",
+  "order": 50,
+  "phase": "winback",
+  "ref": "WB",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Staff mailing",
+  "status": "Planned",
+  "subject": "",
+  "title": "One-off win-back mailing",
+  "trigger": "Date to be agreed after FDRY-3852"
+}

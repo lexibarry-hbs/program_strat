@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2026-12-07",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #4 · Week ahead · Week 2. Full copy, status and owner are in the Send plan tab. One email covers both early-week sessions and closes out Week 1. Describe Catalyst as separate and highly selective. Never call it 'funded' or the next step after Bootcamp.",
+  "offset": 0,
+  "order": 140,
+  "phase": "inprogram",
+  "ref": "SP4",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 4,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Week 2: Customer Discovery Starts, Plus Catalyst Overview Today",
+  "title": "Week 2 ahead + Catalyst Overview",
+  "track": true,
+  "trigger": "Monday morning (Catalyst Overview is at 4:00 PM the same day)",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

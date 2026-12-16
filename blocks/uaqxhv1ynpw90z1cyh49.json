@@ -1,0 +1,21 @@
+{
+  "anchor": "lastLive",
+  "date": "",
+  "edition": "",
+  "kind": "Program content",
+  "notes": "Hi {Name},\n\nWhether you joined us live or are catching up, you can now watch the recording of {Session Title}.\n\n{Short Description}\n\n{Watch the session recording}\n\nWe’d also appreciate your feedback. Your responses help us improve future Foundry sessions and make them more useful for founders.\n\nShare your feedback\n\nBest,\nThe Foundry Team",
+  "offset": 1,
+  "order": 60,
+  "phase": "inprogram",
+  "ref": "F5",
+  "sender": "hbsfoundrysupport@hbs.edu",
+  "source": "Programs team",
+  "status": "Manual now",
+  "stype": "",
+  "subject": "How was it?",
+  "title": "Session Follow Up",
+  "track": true,
+  "trigger": "Follow Up to Session",
+  "updatedAt": "2026-11-30T17:11:32.869Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

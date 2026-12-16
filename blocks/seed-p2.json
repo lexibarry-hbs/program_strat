@@ -1,0 +1,14 @@
+{
+  "kind": "Account notice",
+  "notes": "Live today: promises a decision about four weeks before the start, lists the submitted answers, and links to update or withdraw.\n\nFDRY-3505 proposal (draft, design TBD with HBS Marketing): send from foundry@foundry.hbs.edu; drop the four-week promise (\"once we've reviewed your application\"); replace the answer list with a view/update link; add a free \"Letter to a Founder\" preview; put both sender addresses on the contacts line. No separate \"in review\" email is planned.",
+  "order": 20,
+  "phase": "apply",
+  "ref": "P2",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "Harvard Business School Foundry: We've received your application for the Foundry Bootcamp",
+  "title": "Application received",
+  "trigger": "Applicant submits or updates the application, or moves to a later Bootcamp",
+  "updatedAt": "2026-11-20T19:30:00.000Z"
+}

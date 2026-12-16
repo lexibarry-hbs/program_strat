@@ -1,0 +1,22 @@
+{
+  "anchor": "date",
+  "date": "2026-12-02",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #2 · Recap · Week 1. Full copy, status and owner are in the Send plan tab. Recording usually posts about 24 hours after the session.",
+  "offset": 0,
+  "order": 120,
+  "phase": "inprogram",
+  "ref": "SP2",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 2,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Kickoff Recap: Make Your First Small Promise",
+  "title": "Kickoff recap",
+  "track": true,
+  "trigger": "About 24 hours after Kickoff, once the recording is up",
+  "updatedAt": "2026-12-02T16:51:07.602Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

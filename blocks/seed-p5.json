@@ -1,0 +1,14 @@
+{
+  "kind": "Account notice",
+  "notes": "Stripe also sends its own receipt. Live email confirms the $699 payment, says the login email arrives the week before the start, and offers a full refund within 7 days of payment (\"Request a refund\" link).\n\nFDRY-3505 proposal (draft): new header; remove the refund line and link.",
+  "order": 10,
+  "phase": "commit",
+  "ref": "P5",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "HBS Foundry Bootcamp seat confirmed",
+  "title": "Seat confirmed",
+  "trigger": "Founder completes the commitment payment",
+  "updatedAt": "2026-11-20T19:30:00.000Z"
+}

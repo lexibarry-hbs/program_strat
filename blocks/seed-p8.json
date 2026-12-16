@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "No Foundry copy or branding today.",
+  "order": 10,
+  "phase": "anytime",
+  "ref": "P8",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "Your verification code",
+  "title": "Password reset code",
+  "trigger": "Founder requests a password reset (sign-in service)"
+}

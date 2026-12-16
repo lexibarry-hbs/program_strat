@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2026-12-17",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #8 · Recap · Week 3. Full copy, status and owner are in the Send plan tab. Office Hours may not have a recording, so summarize the takeaways in the email.",
+  "offset": 0,
+  "order": 180,
+  "phase": "inprogram",
+  "ref": "SP8",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 8,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "From Insights to Your Value Proposition",
+  "title": "Office Hours recap + CVP",
+  "track": true,
+  "trigger": "The day after Office Hours, the day before Help Desk",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

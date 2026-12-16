@@ -1,0 +1,22 @@
+{
+  "audience": [
+    "Deep tech",
+    "Software / AI"
+  ],
+  "contact": "",
+  "email": "",
+  "format": [
+    "Live expert session"
+  ],
+  "name": "HubSpot",
+  "notes": "Perk partner.",
+  "owner": "Dani Cuellar",
+  "status": {
+    "bc6": "Not started",
+    "bc7": "Not started",
+    "cat2": "Not started",
+    "ed-2027-febmar": "Idea"
+  },
+  "topic": "First CRM and go-to-market for technical founders",
+  "updated": 1796916045342
+}

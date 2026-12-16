@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "",
+  "order": 10,
+  "phase": "plan",
+  "ref": "L3",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Your monthly plan is scheduled",
+  "title": "Plan scheduled",
+  "trigger": "Founder sets up a plan"
+}

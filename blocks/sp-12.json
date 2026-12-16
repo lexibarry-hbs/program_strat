@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2027-01-14",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #12 · Recap · Week 5. Full copy, status and owner are in the Send plan tab.",
+  "offset": 0,
+  "order": 220,
+  "phase": "inprogram",
+  "ref": "SP12",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 12,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "MVP Recap, Plus How to Protect Your Edge",
+  "title": "MVP recap + IP",
+  "track": true,
+  "trigger": "About 24 hours after the MVP session",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

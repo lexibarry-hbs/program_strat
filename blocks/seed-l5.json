@@ -1,0 +1,21 @@
+{
+  "anchor": "accessEnd",
+  "date": "",
+  "edition": "",
+  "kind": "Marketing",
+  "notes": "Sent by hand to the Oct–Nov cohort on December 2, 2026. Automated in step 3.",
+  "offset": -1,
+  "order": 30,
+  "phase": "ending",
+  "ref": "L5",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Staff mailing",
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Last day of Bootcamp access",
+  "title": "Last day of access",
+  "track": true,
+  "trigger": "Last full day of access; no plan",
+  "updatedAt": "2026-12-02T16:50:54.673Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

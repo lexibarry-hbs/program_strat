@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "",
+  "order": 60,
+  "phase": "plan",
+  "ref": "L11",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Last day to update your card",
+  "title": "Last day to update card",
+  "trigger": "Day before lock after a failed payment; still unpaid"
+}
