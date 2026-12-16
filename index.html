@@ -99,11 +99,15 @@ textarea{min-height:64px;resize:vertical}
 .tab{font:500 15px var(--font);background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);padding:10px 14px;cursor:pointer;margin-bottom:-1px}
 .tab[aria-selected="true"]{color:var(--teal-dark);border-bottom-color:var(--teal)}
 .tab:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.cal{display:flex;flex-direction:column;gap:32px}
+.cal{display:flex;flex-direction:column;gap:48px}
+/* Each section reads as its own block: a divider above, then clear space between its title, description, legend and content. */
+.cal>section{display:flex;flex-direction:column;gap:18px;border-top:1px solid var(--line);padding-top:32px}
+.cal>.pagetitle+section{border-top:0;padding-top:0}
+.cal>section>:empty{display:none}
 .cal h2.sec{font-size:20px;line-height:1.2;font-weight:600;margin:0}
-.sechead{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between}
-.sechead p{margin:4px 0 0;font-size:14px;color:var(--muted);max-width:70ch}
-.calleg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted)}
+.sechead{display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;justify-content:space-between}
+.sechead p{margin:10px 0 0;font-size:14px;line-height:1.5;color:var(--muted);max-width:70ch}
+.calleg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
 .calleg span{display:inline-flex;gap:6px;align-items:center}
 .cs{width:20px;height:11px;border-radius:3px;display:inline-block}
 .gscroll{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
@@ -229,7 +233,7 @@ button.bar:focus-visible{outline:2px solid var(--crimson);outline-offset:1px}
 .t-cele{border-left-color:var(--crimson)}
 .t-none{border-left-color:var(--line);background:var(--surface)}
 .t-other{border-left-color:var(--faint)}
-.typeleg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted)}
+.typeleg{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
 .typeleg span{display:inline-flex;align-items:center;gap:6px}
 .typeleg i{width:0;height:14px;border-left-width:4px;border-left-style:solid;display:inline-block}
 
