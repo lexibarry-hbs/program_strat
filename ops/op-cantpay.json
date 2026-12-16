@@ -1,0 +1,18 @@
+{
+  "cadence": "daily",
+  "days": [],
+  "edition": "",
+  "emailRef": "",
+  "endAnchor": "paymentClose",
+  "endOff": 0,
+  "kind": "Can't-pay review",
+  "notes": "Do this first every day: applicants who said they can't pay the $699 fee.",
+  "order": 10,
+  "owner": "David, Lexi, Kat",
+  "since": "2026-11-23",
+  "startAnchor": "admitStart",
+  "startOff": 0,
+  "title": "Can't-pay review",
+  "updatedAt": "2026-11-23T15:00:00.000Z",
+  "variant": ""
+}

@@ -1,0 +1,20 @@
+{
+  "cadence": "days",
+  "days": [
+    5
+  ],
+  "edition": "",
+  "emailRef": "",
+  "endAnchor": "appsClose",
+  "endOff": 7,
+  "kind": "Rejection email",
+  "notes": "Eligibility template: must be based in the United States.",
+  "order": 70,
+  "owner": "David, Lexi, Kat",
+  "since": "2026-11-23",
+  "startAnchor": "admitStart",
+  "startOff": 0,
+  "title": "Rejection email: outside the US",
+  "updatedAt": "2026-11-23T15:00:00.000Z",
+  "variant": "Outside the US"
+}

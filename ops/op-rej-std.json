@@ -1,0 +1,20 @@
+{
+  "cadence": "days",
+  "days": [
+    5
+  ],
+  "edition": "",
+  "emailRef": "P6",
+  "endAnchor": "appsClose",
+  "endOff": 7,
+  "kind": "Rejection email",
+  "notes": "6a in the admin portal.",
+  "order": 60,
+  "owner": "David, Lexi, Kat",
+  "since": "2026-11-23",
+  "startAnchor": "admitStart",
+  "startOff": 0,
+  "title": "Rejection email: reject",
+  "updatedAt": "2026-11-23T15:00:00.000Z",
+  "variant": "Reject (standard)"
+}

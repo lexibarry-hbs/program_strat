@@ -1,0 +1,38 @@
+{
+  "breaks": [],
+  "dates": {
+    "accessEnd": "2027-04-02",
+    "accessOpen": "2027-01-27",
+    "admitStart": "2026-09-01",
+    "appsClose": "",
+    "catalyst": "2027-04-30",
+    "kickoff": "2027-02-01",
+    "lastLive": "2027-03-26",
+    "officialEnd": "2027-03-31",
+    "paymentClose": "2027-01-22"
+  },
+  "link": "https://harvardbusiness-dtx.atlassian.net/wiki/spaces/FDRY/pages/2222227464/Bootcamp+Guidelines",
+  "name": "February–March",
+  "order": 30,
+  "status": "Projected",
+  "sub": "2027 · 8th edition",
+  "tbc": [
+    "lastLive"
+  ],
+  "themes": {
+    "1": "Founder Mindset | Ideation",
+    "2": "Problem Discovery & Validation",
+    "3": "Solution Development",
+    "4": "Test Design & Solution Validation",
+    "5": "IP* | Regulatory* | Business Model",
+    "6": "Go-to-Market (includes Dual Use)",
+    "7": "Legal | Founding Team (includes Advisory Boards)",
+    "8": "Funding (New) | Pitch"
+  },
+  "updatedAt": "2026-12-15T15:10:00.000Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "weekAssets": {},
+  "weekNotes": {
+    "5": "*IP and Regulatory are optional for business and non-regulated ventures."
+  }
+}

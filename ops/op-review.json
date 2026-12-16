@@ -1,0 +1,21 @@
+{
+  "cadence": "days",
+  "days": [
+    2,
+    4
+  ],
+  "edition": "",
+  "emailRef": "",
+  "endAnchor": "appsClose",
+  "endOff": 4,
+  "kind": "Application review",
+  "notes": "Decide each application within 7 days of submission (Bootcamp Guidelines).",
+  "order": 20,
+  "owner": "David, Lexi, Kat",
+  "since": "2026-11-23",
+  "startAnchor": "admitStart",
+  "startOff": 0,
+  "title": "Application review",
+  "updatedAt": "2026-11-23T15:00:00.000Z",
+  "variant": ""
+}

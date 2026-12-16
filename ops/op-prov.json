@@ -1,0 +1,18 @@
+{
+  "cadence": "once",
+  "days": [],
+  "edition": "",
+  "emailRef": "P7",
+  "endAnchor": "paymentClose",
+  "endOff": 4,
+  "kind": "Provisioning",
+  "notes": "From the paid list. The access reservation must exist before the Cognito account, or the founder hits the paywall.",
+  "order": 100,
+  "owner": "Jorge",
+  "since": "2026-11-23",
+  "startAnchor": "paymentClose",
+  "startOff": 3,
+  "title": "Provisioning",
+  "updatedAt": "2026-11-23T15:00:00.000Z",
+  "variant": ""
+}

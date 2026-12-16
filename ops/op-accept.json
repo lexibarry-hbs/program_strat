@@ -1,0 +1,18 @@
+{
+  "cadence": "auto",
+  "days": [],
+  "edition": "",
+  "emailRef": "P3",
+  "endAnchor": "paymentClose",
+  "endOff": 0,
+  "kind": "Acceptance emails",
+  "notes": "send automatically when an applicant is admitted",
+  "order": 90,
+  "owner": "Platform",
+  "since": "2026-11-23",
+  "startAnchor": "admitStart",
+  "startOff": 0,
+  "title": "Acceptance emails",
+  "updatedAt": "2026-11-23T15:00:00.000Z",
+  "variant": ""
+}

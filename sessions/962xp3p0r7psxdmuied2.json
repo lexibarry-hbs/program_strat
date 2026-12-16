@@ -1,0 +1,34 @@
+{
+  "assets": [
+    {
+      "kind": "Experience",
+      "label": "Catalyst page",
+      "url": "https://hbsfoundry.org/catalyst",
+      "why": ""
+    },
+    {
+      "kind": "Experience",
+      "label": "Files & Data Room",
+      "url": "https://hbsfoundry.org/my-files",
+      "why": "Gather the deck and materials to share."
+    }
+  ],
+  "date": "2027-01-20",
+  "edition": "ed-2026-decjan",
+  "end": "17:00",
+  "format": "Information Session with Moderated Q&A, with Industry Breakouts",
+  "host": "Regina, Lex",
+  "link": "",
+  "notes": "",
+  "start": "16:00",
+  "status": "Confirmed",
+  "submission": "",
+  "suggestedBy": "Lexi",
+  "title": "Make the Most of Catalyst",
+  "topics": "Specific how-to make the most of the Catalyst application and process. You need to have watched the overview in order to attend this session. Office Hours hosts (Dani, Nick, Matt, Margaret, Lexi)",
+  "type": "Other",
+  "updatedAt": "2026-11-23T19:26:20.119Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 6,
+  "weekTo": 0
+}

@@ -1,0 +1,38 @@
+{
+  "breaks": [
+    {
+      "end": "2026-11-27",
+      "label": "Thanksgiving break",
+      "start": "2026-11-23"
+    }
+  ],
+  "dates": {
+    "accessEnd": "2026-12-02",
+    "accessOpen": "2026-09-30",
+    "admitStart": "2026-09-01",
+    "appsClose": "2026-09-01",
+    "catalyst": "2026-12-02",
+    "kickoff": "2026-10-05",
+    "lastLive": "2026-12-03",
+    "officialEnd": "2026-11-30",
+    "paymentClose": "2026-09-27"
+  },
+  "link": "https://harvardbusiness-dtx.atlassian.net/wiki/spaces/FDRY/pages/2209644548/Bootcamp+Timeline+October+November+2026",
+  "name": "October–November",
+  "order": 10,
+  "status": "Confirmed",
+  "sub": "2026 · 6th edition",
+  "tbc": [],
+  "themes": {
+    "1": "Founder Mindset — Idea",
+    "2": "Customer Discovery — Problem — Validation",
+    "3": "Customer Discovery — Customers",
+    "4": "Solution — Testing and Validation",
+    "5": "Solution Validation — Testing — Intellectual Property",
+    "6": "Business Model — Pricing — Go-to-Market — Founder Selling",
+    "7": "Regulatory — Legal — Founding Team — Hiring — Culture",
+    "8": "Perfect Your Pitch — Apply for Foundry Catalyst"
+  },
+  "updatedAt": "2026-11-30T19:21:32.698Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

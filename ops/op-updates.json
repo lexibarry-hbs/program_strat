@@ -1,0 +1,20 @@
+{
+  "cadence": "days",
+  "days": [
+    1
+  ],
+  "edition": "",
+  "emailRef": "",
+  "endAnchor": "updatesUntil",
+  "endOff": 0,
+  "kind": "Review updated applications",
+  "notes": "Applicants can update their answers until a decision or the round's update deadline.",
+  "order": 30,
+  "owner": "David, Lexi, Kat",
+  "since": "2026-11-23",
+  "startAnchor": "admitStart",
+  "startOff": 0,
+  "title": "Review updated applications",
+  "updatedAt": "2026-11-23T15:00:00.000Z",
+  "variant": ""
+}

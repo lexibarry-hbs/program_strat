@@ -1,0 +1,319 @@
+{
+  "breaks": [
+    {
+      "end": "2027-01-03",
+      "label": "Winter break",
+      "start": "2026-12-21"
+    }
+  ],
+  "dates": {
+    "accessEnd": "2027-02-05",
+    "accessOpen": "2026-11-25",
+    "admitStart": "2026-10-12",
+    "appsClose": "2026-11-09",
+    "catalyst": "2027-02-01",
+    "kickoff": "2026-11-30",
+    "lastLive": "2027-02-04",
+    "officialEnd": "2027-02-05",
+    "paymentClose": "2026-11-20"
+  },
+  "link": "https://harvardbusiness-dtx.atlassian.net/wiki/spaces/FDRY/pages/2343337985/Bootcamp+Timeline+December+2026+January+2027",
+  "name": "December–January",
+  "openDates": [
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-14",
+    "2026-12-16",
+    "2026-12-17",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07",
+    "2027-01-11",
+    "2027-01-13",
+    "2027-01-19",
+    "2027-01-20",
+    "2027-01-25",
+    "2027-01-28",
+    "2027-02-01",
+    "2027-02-02",
+    "2027-02-03"
+  ],
+  "order": 20,
+  "status": "Confirmed",
+  "sub": "2026–27 · 7th edition",
+  "tbc": [
+    "catalyst"
+  ],
+  "themes": {
+    "1": "Kick Off",
+    "2": "Problem, Customer",
+    "3": "Problem, Customer",
+    "4": "Solution, IP",
+    "5": "Solution, IP",
+    "6": "Business Model, GTM",
+    "7": "Regulatory, Legal, Team",
+    "8": "Pitch"
+  },
+  "updatedAt": "2026-11-30T19:21:55.503Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "weekAssets": {
+    "1": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 1 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Video or recording",
+        "label": "The Founder Mindset Deep Dive (Reza Satchu)",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Inside the Bootcamp tab, alongside Week 1."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Avoid Failure · Spot Failure Patterns",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": "Sets the founder mindset early."
+      },
+      {
+        "kind": "Experience",
+        "label": "Community: set up your profile and join your Pod",
+        "url": "https://hbsfoundry.org/community",
+        "why": "Pods appear once an admin approves access."
+      },
+      {
+        "kind": "Other",
+        "label": "Profile · Preferences: pick Business or Deep Tech content",
+        "url": "https://hbsfoundry.org/profile",
+        "why": "Changes which Know How track they see."
+      }
+    ],
+    "2": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 2 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Customer Problem · Problem Worth Pursuing",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Problem Statement",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": "Explore here; complete the step in the Bootcamp tab."
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Customer Persona",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": ""
+      }
+    ],
+    "3": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 3 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Customer Problem · Interviews & Personas",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Interview Guide",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": "Questions for customer interviews."
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Interview Insights",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": "Key learnings once interviews are done."
+      },
+      {
+        "kind": "AI agent",
+        "label": "Customer Simulation Agent: practice an interview",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": "Feedback on how they interviewed."
+      }
+    ],
+    "4": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 4 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Solution · Customer Value Proposition",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Value Proposition",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Competitive Analysis",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": ""
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Deep Tech track: IP and patents content",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": "For deep tech founders (switch track in Profile · Preferences)."
+      }
+    ],
+    "5": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 5 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Solution · Prototyping & Testing",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Market Size",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "Chat with Jim Matheson or Satish Tadikonda (AI clones)",
+        "url": "https://hbsfoundry.org/chat",
+        "why": "Deep tech, hardware, life sciences and regulatory questions."
+      }
+    ],
+    "6": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 6 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Business Model · Build Financial Models",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Go-to-Market · Founder Selling",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agents: Business Model, Financial Model, Monetization Plan, Channel Strategy",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": ""
+      },
+      {
+        "kind": "Experience",
+        "label": "Sales Simulator: practice a sales call",
+        "url": "https://hbsfoundry.org/sales-simulator",
+        "why": "Feedback from the Lou Shipley AI."
+      }
+    ],
+    "7": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 7 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Founder · Co-Founders & Roles · Founders' Agreement",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Team · Managing Your Team · Legal & HR",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agents: Founders' Agreement and Team Description",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": ""
+      },
+      {
+        "kind": "Experience",
+        "label": "Board Meeting simulation",
+        "url": "https://hbsfoundry.org/practice/board-meeting",
+        "why": "Business or Scientific Advisory Board."
+      }
+    ],
+    "8": [
+      {
+        "kind": "Experience",
+        "label": "Bootcamp: Week 8 steps",
+        "url": "https://hbsfoundry.org/bootcamp",
+        "why": "Work here is what counts toward Bootcamp progress."
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Pitching · Storytelling · Traction & Proof",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "Know How topic",
+        "label": "Know How: Funding · Venture Capital · Fundraising Best Practices",
+        "url": "https://hbsfoundry.org/experiences/know-how",
+        "why": ""
+      },
+      {
+        "kind": "AI agent",
+        "label": "AI Agent: Pitch Deck",
+        "url": "https://hbsfoundry.org/experiences/ai-agents",
+        "why": ""
+      },
+      {
+        "kind": "Experience",
+        "label": "Pitch Simulator: VC, angel or elevator pitch",
+        "url": "https://hbsfoundry.org/pitch",
+        "why": ""
+      },
+      {
+        "kind": "Experience",
+        "label": "Catalyst page: apply or update your application",
+        "url": "https://hbsfoundry.org/catalyst",
+        "why": "Deck, 90-second pitch video and questions."
+      }
+    ]
+  },
+  "weekNotes": {
+    "6": "Tue Jan 19 is Matt's birthday: no Catalyst session that day."
+  }
+}
