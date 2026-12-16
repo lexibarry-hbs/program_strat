@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "",
+  "order": 20,
+  "phase": "plan",
+  "ref": "L12",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Your subscription has been canceled",
+  "title": "Plan canceled",
+  "trigger": "Founder cancels; the plan ends at the end of the paid period"
+}

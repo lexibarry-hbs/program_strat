@@ -1,0 +1,17 @@
+{
+  "anchor": "date",
+  "date": "2026-11-19",
+  "edition": "ed-2026-octnov",
+  "kind": "Marketing",
+  "notes": "Oct–Nov cohort founders without a plan (about 175). FDRY-3851.",
+  "offset": 0,
+  "order": 10,
+  "phase": "ending",
+  "ref": "M1",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Staff mailing",
+  "status": "Manual now",
+  "subject": "13 days / 12 days of Bootcamp access left",
+  "title": "Days of access left",
+  "trigger": "November 19–20, 2026, in two batches"
+}

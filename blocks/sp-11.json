@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2027-01-11",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #11 · Week ahead · Week 5. Full copy, status and owner are in the Send plan tab. Both sessions are tentative. Confirm them, and the Community session time, before sending.",
+  "offset": 0,
+  "order": 210,
+  "phase": "inprogram",
+  "ref": "SP11",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 11,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Week 5: Get Ready to Build Your MVP",
+  "title": "Week 5 ahead: MVP prep",
+  "track": true,
+  "trigger": "Monday morning, two days before the MVP session",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

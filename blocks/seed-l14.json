@@ -1,0 +1,13 @@
+{
+  "kind": "Marketing",
+  "notes": "",
+  "order": 40,
+  "phase": "plan",
+  "ref": "L14",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "One week left on your plan / Last day of your plan",
+  "title": "Plan ending soon",
+  "trigger": "Canceled plan end minus 7 and minus 1 days"
+}

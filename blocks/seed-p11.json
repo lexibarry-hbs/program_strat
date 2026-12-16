@@ -1,0 +1,20 @@
+{
+  "anchor": "",
+  "date": "",
+  "edition": "",
+  "kind": "Account notice",
+  "notes": "Founder reopens an expired offer link before the payment close and selects Request a New Link. Renewal is automatic, with no staff step and no capacity check. The new link is valid up to 10 days, capped by the payment close (December: Fri, Nov 20, 11:59 PM ET). Email content not documented in FDRY-3505.",
+  "offset": 0,
+  "order": 25,
+  "phase": "decision",
+  "ref": "P11",
+  "sender": "",
+  "source": "Platform",
+  "status": "Live",
+  "stype": "",
+  "subject": "",
+  "title": "New payment link",
+  "track": false,
+  "trigger": "Founder requests a new link after their window lapses, if there is space",
+  "updatedAt": "2026-11-20T19:30:00.000Z"
+}

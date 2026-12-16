@@ -1,0 +1,34 @@
+{
+  "assets": [
+    {
+      "kind": "Know How topic",
+      "label": "Know How: Solution · Prototyping & Testing",
+      "url": "https://hbsfoundry.org/experiences/know-how",
+      "why": ""
+    },
+    {
+      "kind": "AI agent",
+      "label": "AI Agent: Value Proposition",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": ""
+    }
+  ],
+  "date": "2027-01-13",
+  "edition": "ed-2026-decjan",
+  "end": "17:00",
+  "format": "Workshop",
+  "host": "Codex",
+  "link": "",
+  "notes": "",
+  "start": "16:00",
+  "status": "Tentative",
+  "submission": "",
+  "suggestedBy": "Alexa + Neeka",
+  "title": "Build an MVP without a Technical Team",
+  "topics": "MVPs and prototyping; IP basics for founders; build vs. buy",
+  "type": "Content session",
+  "updatedAt": "2026-11-23T16:34:00.300Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 5,
+  "weekTo": 5
+}

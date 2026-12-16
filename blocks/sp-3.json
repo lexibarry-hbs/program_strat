@@ -1,0 +1,22 @@
+{
+  "anchor": "date",
+  "date": "2026-12-03",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #3 · Help Desk · Week 1. Full copy, status and owner are in the Send plan tab. Link the Help Desk question form.",
+  "offset": 0,
+  "order": 130,
+  "phase": "inprogram",
+  "ref": "SP3",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 3,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Bring Your Idea to Friday's Office Hours, Plus Professor Eisenmann Next Week",
+  "title": "Help Desk nudge (Dec 4)",
+  "track": true,
+  "trigger": "The day before Help Desk",
+  "updatedAt": "2026-12-02T21:24:28.613Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

@@ -1,0 +1,33 @@
+{
+  "assets": [
+    {
+      "kind": "AI agent",
+      "label": "AI Agent: Value Proposition",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": ""
+    },
+    {
+      "kind": "AI agent",
+      "label": "AI Agent: Competitive Analysis",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": ""
+    }
+  ],
+  "date": "",
+  "edition": "ed-2026-decjan",
+  "end": "",
+  "format": "",
+  "host": "",
+  "link": "",
+  "notes": "",
+  "start": "",
+  "status": "Tentative",
+  "submission": "",
+  "suggestedBy": "",
+  "title": "Office Hours: Solution",
+  "topics": "",
+  "type": "Office hours",
+  "updatedAt": "2026-11-19T22:00:00.000Z",
+  "week": 6,
+  "weekTo": 0
+}

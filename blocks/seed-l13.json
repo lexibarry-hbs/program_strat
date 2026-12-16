@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "",
+  "order": 30,
+  "phase": "plan",
+  "ref": "L13",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Your plan continues",
+  "title": "Plan continues",
+  "trigger": "Founder uses Keep My Plan"
+}

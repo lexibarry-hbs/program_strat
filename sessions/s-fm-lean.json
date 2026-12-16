@@ -1,0 +1,46 @@
+{
+  "assets": [
+    {
+      "kind": "AI agent",
+      "label": "AI Agent: Interview Guide",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": "Build interview questions before the workshop."
+    },
+    {
+      "kind": "AI agent",
+      "label": "Customer Simulation Agent",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": "Practice an interview afterwards."
+    },
+    {
+      "kind": "AI agent",
+      "label": "Chat with the Tom Eisenmann AI clone",
+      "url": "https://hbsfoundry.org/chat",
+      "why": "Lean experimentation and business model questions."
+    },
+    {
+      "kind": "Know How topic",
+      "label": "Know How: Customer Problem",
+      "url": "https://hbsfoundry.org/experiences/know-how",
+      "why": ""
+    }
+  ],
+  "date": "2027-02-11",
+  "edition": "ed-2027-febmar",
+  "end": "17:00",
+  "format": "Workshop",
+  "host": "Tom Eisenmann",
+  "link": "",
+  "notes": "Copied from December–January.",
+  "start": "16:00",
+  "status": "Tentative",
+  "submission": "Work submission and review required (select 6 founders as examples)",
+  "suggestedBy": "Lexi",
+  "title": "[HBS Foundry Bootcamp] Lean Experimentation & Customer Discovery with Tom Eisenmann",
+  "topics": "Customer interviews in practice; finding early adopters; B2B vs. B2C discovery",
+  "type": "Content session",
+  "updatedAt": "2026-12-09T21:58:51.000Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 2,
+  "weekTo": 3
+}

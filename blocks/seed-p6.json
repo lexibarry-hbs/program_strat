@@ -1,0 +1,21 @@
+{
+  "anchor": "appsClose",
+  "date": "",
+  "edition": "",
+  "kind": "Account notice",
+  "notes": "Copy is editable in Founder Email.",
+  "offset": 7,
+  "order": 30,
+  "phase": "decision",
+  "ref": "P6",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Foundry: Your Foundry Bootcamp application",
+  "title": "Application not accepted",
+  "track": true,
+  "trigger": "Admin sends rejections where the reviewer chose 6a (standard) or 6b (invite to reapply)",
+  "updatedAt": "2026-11-20T18:26:15.392Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

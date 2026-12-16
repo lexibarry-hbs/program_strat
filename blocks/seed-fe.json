@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "Only Marketing updates carries an unsubscribe link.",
+  "order": 20,
+  "phase": "anytime",
+  "ref": "FE",
+  "sender": "Foundry support, Organizations, No reply, or Marketing updates",
+  "source": "Staff mailing",
+  "status": "Live",
+  "subject": "Written per mailing",
+  "title": "Founder Email mailings",
+  "trigger": "Staff send by hand, now or scheduled up to 90 days ahead"
+}

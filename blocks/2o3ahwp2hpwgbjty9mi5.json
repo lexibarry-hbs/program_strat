@@ -1,0 +1,21 @@
+{
+  "anchor": "accessOpen",
+  "date": "",
+  "edition": "",
+  "kind": "Program content",
+  "notes": "",
+  "offset": -1,
+  "order": 50,
+  "phase": "commit",
+  "ref": "P6",
+  "sender": "hbsfoundrysupport@hbs.edu",
+  "source": "Programs team",
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Welcome to Foundry Bootcamp: How to Get Started",
+  "title": "{Bootcamp} Welcome Email - Provisioned Users",
+  "track": true,
+  "trigger": "",
+  "updatedAt": "2026-11-24T18:05:56.349Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

@@ -1,0 +1,18 @@
+{
+  "anchor": "accessOpen",
+  "date": "",
+  "edition": "",
+  "kind": "Account notice",
+  "notes": "Founders on hbs.edu get P10 instead. The live email gives no exact date (\"the week before the start\"); the FDRY-3505 proposed success page says Wed, Nov 25 for December, which matches this edition's access-open date.",
+  "offset": 0,
+  "order": 20,
+  "phase": "commit",
+  "ref": "P7",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "Welcome to Foundry — your journey starts today!",
+  "title": "Login credentials",
+  "trigger": "Admin sets up the founder's account (sign-in service sends a temporary password)",
+  "updatedAt": "2026-11-20T19:30:00.000Z"
+}

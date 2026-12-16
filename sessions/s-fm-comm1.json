@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "kind": "Experience",
+      "label": "Community",
+      "url": "https://hbsfoundry.org/community",
+      "why": "Pods and Community Spaces."
+    }
+  ],
+  "date": "2027-02-09",
+  "edition": "ed-2027-febmar",
+  "end": "18:00",
+  "format": "",
+  "host": "Regina",
+  "link": "",
+  "notes": "Copied from December–January.",
+  "start": "17:00",
+  "status": "Tentative",
+  "submission": "",
+  "suggestedBy": "Regina",
+  "title": "Community: Make the Most",
+  "topics": "Pods, Leads, the benefits of community, super-user speakers",
+  "type": "Pod meeting",
+  "updatedAt": "2026-12-09T21:58:51.000Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 2,
+  "weekTo": 3
+}

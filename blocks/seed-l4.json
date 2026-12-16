@@ -1,0 +1,21 @@
+{
+  "anchor": "accessEnd",
+  "date": "",
+  "edition": "",
+  "kind": "Marketing",
+  "notes": "Sent by hand to the Oct–Nov cohort on November 25, 2026. Automated in step 3.",
+  "offset": -7,
+  "order": 20,
+  "phase": "ending",
+  "ref": "L4",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Staff mailing",
+  "status": "Manual now",
+  "stype": "",
+  "subject": "One week of Bootcamp access left",
+  "title": "One week left",
+  "track": true,
+  "trigger": "Access end minus 7 days; no plan",
+  "updatedAt": "2026-11-30T17:11:08.583Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

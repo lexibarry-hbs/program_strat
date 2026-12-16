@@ -1,0 +1,14 @@
+{
+  "kind": "Account notice",
+  "notes": "Self-pay founders can request a fresh link if their deadline passes. Opens a payment window of about 10 days (December edition: to Sun, Nov 15, 11:59 PM ET). Live email signed by Katharina Rings, Director.\n\nFDRY-3505 proposal (draft): subject \"You're admitted to the December Foundry Bootcamp\"; send from foundry@foundry.hbs.edu; dates, $699 fee and hold deadline above one \"Secure My Spot\" button; welcome video card from Lexi Barry (still to be recorded); drop the \"apply for a future bootcamp\" line and move the FAQ link below the button.\n\nDecember data: 320 delivered, 88% opened (upper bound), 47% of openers reached the offer page, 57% of payers paid within a day.",
+  "order": 10,
+  "phase": "decision",
+  "ref": "P3",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "3a: Congratulations! Your application to the December Harvard Business School Foundry Bootcamp has been accepted / 3b: Welcome to HBS Foundry! Secure Your Spot Today!",
+  "title": "Commitment invitation",
+  "trigger": "Admin invites an admitted applicant (3a self-pay; 3b organization-paid, guest, or member)",
+  "updatedAt": "2026-11-20T19:30:00.000Z"
+}

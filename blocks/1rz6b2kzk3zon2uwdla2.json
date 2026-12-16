@@ -1,0 +1,21 @@
+{
+  "anchor": "accessEnd",
+  "date": "",
+  "edition": "",
+  "kind": "Program content",
+  "notes": "Hi founders,\n\nThank you for taking part in our pitch research. Your time and honest feedback are shaping how we support founders, and we’re grateful.\n\nAs a thank-you, we’ve added one complimentary month to your Foundry account. \n\n\n\nYour access now runs through January 1, 2027 one month past the end of the current Bootcamp. At that time you will be able to opt-in to subscription for continued use of the platform. \n\n\n\nYou don’t need to do anything. We’ve already applied the extension to your existing account, so you can keep logging in as usual. Use the extra time to revisit Bootcamp content, keep working with Foundry AI, or pick up anything you didn’t get to.\n\n\n\nAdditionally, you will continue to have access to your Catalyst application, if you choose to apply, through your free month. This means you do not need to submit your application by the Dec 1st Priority deadline established for your Bootcamp. \n\nIf you have trouble getting into your account, email hbsfoundrysupport@hbs.edu and we’ll help.\n\nThanks again for helping us build something better for our founders.\n\n\n\nBest,\n\n\n\nLexi",
+  "offset": 7,
+  "order": 40,
+  "phase": "inprogram",
+  "ref": "L5",
+  "sender": "abarry@hbs.edu",
+  "source": "Staff mailing",
+  "status": "Manual now",
+  "stype": "",
+  "subject": "A Thank-You From Foundry: One Extra Month of Access",
+  "title": "Complimentary Access",
+  "track": true,
+  "trigger": "Week Before Access Ends",
+  "updatedAt": "2026-11-20T18:25:29.649Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

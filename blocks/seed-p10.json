@@ -1,0 +1,21 @@
+{
+  "anchor": "accessOpen",
+  "date": "",
+  "edition": "",
+  "kind": "Account notice",
+  "notes": "",
+  "offset": 0,
+  "order": 40,
+  "phase": "commit",
+  "ref": "P10",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "stype": "",
+  "subject": "Welcome to Foundry — your journey starts today!",
+  "title": "HBS SSO sign-in invitation",
+  "track": false,
+  "trigger": "Admin sets up an account on an hbs.edu address",
+  "updatedAt": "2026-11-24T20:49:13.605Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

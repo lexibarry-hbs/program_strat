@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2027-01-29",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #17 · Recap · Week 7. Full copy, status and owner are in the Send plan tab. Tentative session. If it's cancelled, skip this send.",
+  "offset": 0,
+  "order": 270,
+  "phase": "inprogram",
+  "ref": "SP17",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 17,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Pitch Practice Recap: One More Rep Before Capstone",
+  "title": "Pitch practice recap",
+  "track": true,
+  "trigger": "About 24 hours after pitch practice",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2027-01-27",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #16 · Recap · Week 7. Full copy, status and owner are in the Send plan tab.",
+  "offset": 0,
+  "order": 260,
+  "phase": "inprogram",
+  "ref": "SP16",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 16,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Shikhar Ghosh Recap: Put Your Founders' Agreement in Writing",
+  "title": "Ghosh recap: founders' agreement",
+  "track": true,
+  "trigger": "About 24 hours after the session",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

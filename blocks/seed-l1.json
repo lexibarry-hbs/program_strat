@@ -1,0 +1,17 @@
+{
+  "anchor": "accessOpen",
+  "date": "",
+  "edition": "",
+  "kind": "Account notice",
+  "notes": "FDRY-3138 step 2.",
+  "offset": 0,
+  "order": 10,
+  "phase": "inprogram",
+  "ref": "L1",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Your Foundry workspace is open",
+  "title": "Workspace is open",
+  "trigger": "Access start date, or account setup for late joiners; sent once"
+}

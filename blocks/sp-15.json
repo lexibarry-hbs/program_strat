@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2027-01-25",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #15 · Week ahead · Week 7. Full copy, status and owner are in the Send plan tab. Pitch practice is tentative. If it's cancelled, drop that paragraph and fold send #17 into this one.",
+  "offset": 0,
+  "order": 250,
+  "phase": "inprogram",
+  "ref": "SP15",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 15,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Week 7: Your Team, Legal Basics, and Pitch Practice",
+  "title": "Week 7 ahead: Team, Legal, Pitch",
+  "track": true,
+  "trigger": "Monday morning, the day before Professor Ghosh's session",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

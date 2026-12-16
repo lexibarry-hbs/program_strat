@@ -1,0 +1,21 @@
+{
+  "anchor": "date",
+  "date": "2027-02-02",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #19 · Capstone · Week 8. Full copy, status and owner are in the Send plan tab. If access ends later than Feb 2, send Wednesday, Feb 3, after the recording is up.",
+  "offset": 0,
+  "order": 290,
+  "phase": "inprogram",
+  "ref": "SP19",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 19,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Congratulations, Founders. Here's What's Next",
+  "title": "Congratulations + what's next",
+  "track": true,
+  "trigger": "Same evening, right after Capstone (before access ends)",
+  "updatedAt": "2026-11-30T17:00:00.000Z"
+}

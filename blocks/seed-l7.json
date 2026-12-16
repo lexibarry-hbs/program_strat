@@ -1,0 +1,17 @@
+{
+  "anchor": "accessEnd",
+  "date": "",
+  "edition": "",
+  "kind": "Marketing",
+  "notes": "Sent by hand to the Oct–Nov cohort on December 9, 2026. Automated in step 3.",
+  "offset": 7,
+  "order": 20,
+  "phase": "winback",
+  "ref": "L7",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Staff mailing",
+  "status": "Manual now",
+  "subject": "What are you working on?",
+  "title": "Day-7 check-in",
+  "trigger": "7 days after access or a plan ends; no plan"
+}

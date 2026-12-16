@@ -1,0 +1,14 @@
+{
+  "kind": "Account notice",
+  "notes": "Code expires in 10 minutes. FDRY-3505 proposal: no change to the email; only the verification page intro is reworded.",
+  "order": 10,
+  "phase": "apply",
+  "ref": "P1",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Live",
+  "subject": "Your HBS Foundry verification code",
+  "title": "Verification code",
+  "trigger": "Applicant asks for a code on the application form",
+  "updatedAt": "2026-11-20T19:30:00.000Z"
+}

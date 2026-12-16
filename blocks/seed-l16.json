@@ -1,0 +1,13 @@
+{
+  "kind": "Account notice",
+  "notes": "",
+  "order": 40,
+  "phase": "winback",
+  "ref": "L16",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Welcome back to Foundry",
+  "title": "Welcome back",
+  "trigger": "Founder subscribes after access ended"
+}

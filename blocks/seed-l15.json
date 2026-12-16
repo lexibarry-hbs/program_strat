@@ -1,0 +1,13 @@
+{
+  "kind": "Marketing",
+  "notes": "",
+  "order": 10,
+  "phase": "winback",
+  "ref": "L15",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "Your Foundry plan ended today – Keep going!",
+  "title": "Plan ended",
+  "trigger": "Plan ends (canceled, or unpaid after the grace period); not sent if rescued"
+}

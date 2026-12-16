@@ -1,0 +1,17 @@
+{
+  "anchor": "accessEnd",
+  "date": "",
+  "edition": "",
+  "kind": "Marketing",
+  "notes": "",
+  "offset": 30,
+  "order": 30,
+  "phase": "winback",
+  "ref": "L8",
+  "sender": "hello@m.hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "subject": "What's next for your venture? Build it with Foundry",
+  "title": "Day-30 win-back",
+  "trigger": "30 days after access or a plan ends; no plan"
+}

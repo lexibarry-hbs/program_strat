@@ -1,0 +1,40 @@
+{
+  "assets": [
+    {
+      "kind": "AI agent",
+      "label": "Chat with the Shikhar Ghosh AI clone",
+      "url": "https://hbsfoundry.org/chat",
+      "why": "Co-founder equity and board dynamics."
+    },
+    {
+      "kind": "AI agent",
+      "label": "AI Agent: Founders' Agreement",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": ""
+    },
+    {
+      "kind": "Know How topic",
+      "label": "Know How: Founder · Co-Founders & Roles",
+      "url": "https://hbsfoundry.org/experiences/know-how",
+      "why": ""
+    }
+  ],
+  "date": "2027-03-16",
+  "edition": "ed-2027-febmar",
+  "end": "17:00",
+  "format": "Webinar",
+  "host": "Shikhar Ghosh",
+  "link": "",
+  "notes": "Copied from December–January.",
+  "start": "16:00",
+  "status": "Tentative",
+  "submission": "Complete funding/pitching sections",
+  "suggestedBy": "Lexi",
+  "title": "Building Your Team with Shikhar Ghosh",
+  "topics": "Co-founder agreements and equity; first hires; regulated markets",
+  "type": "Content session",
+  "updatedAt": "2026-12-09T21:58:51.000Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 7,
+  "weekTo": 0
+}

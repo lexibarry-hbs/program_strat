@@ -1,0 +1,21 @@
+{
+  "anchor": "",
+  "date": "",
+  "edition": "",
+  "kind": "Account notice",
+  "notes": "FDRY-3138 step 2.  https://harvardbusiness-dtx.atlassian.net/wiki/x/BYBIk",
+  "offset": 0,
+  "order": 30,
+  "phase": "inprogram",
+  "ref": "L9",
+  "sender": "foundry@hbsfoundry.org",
+  "source": "Platform",
+  "status": "Planned",
+  "stype": "",
+  "subject": "Your access has been extended",
+  "title": "Access extended",
+  "track": true,
+  "trigger": "Admin extends access",
+  "updatedAt": "2026-11-20T17:59:53.565Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

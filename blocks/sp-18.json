@@ -1,0 +1,22 @@
+{
+  "anchor": "date",
+  "date": "2027-02-01",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #18 · Expert prep · Week 8. Full copy, status and owner are in the Send plan tab. Give every deadline with its time (Bootcamp Guidelines). Take the dates from the edition page. Don't present Catalyst as the next step after Bootcamp.",
+  "offset": 0,
+  "order": 280,
+  "phase": "inprogram",
+  "ref": "SP18",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 18,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Capstone is Tomorrow: Finish Your Final Pitch",
+  "title": "Capstone eve: final pitch",
+  "track": true,
+  "trigger": "The day before Capstone",
+  "updatedAt": "2026-12-02T20:02:38.027Z",
+  "updatedBy": "u_a2g8XKKpNUXDJr4yb_9lHQ"
+}

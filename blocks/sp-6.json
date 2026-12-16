@@ -1,0 +1,22 @@
+{
+  "anchor": "date",
+  "date": "2026-12-11",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #6 · Recap · Week 2. Full copy, status and owner are in the Send plan tab. Catalyst follow-ups are folded in here, so there's no separate email.",
+  "offset": 0,
+  "order": 160,
+  "phase": "inprogram",
+  "ref": "SP6",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 6,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Recap: Turn Your Interviews Into Insights",
+  "title": "Eisenmann recap",
+  "track": true,
+  "trigger": "About 24 hours after the session",
+  "updatedAt": "2026-12-11T16:11:40.914Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

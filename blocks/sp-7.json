@@ -1,0 +1,22 @@
+{
+  "anchor": "date",
+  "date": "2026-12-14",
+  "edition": "ed-2026-decjan",
+  "kind": "Program content",
+  "notes": "Send plan #7 · Week ahead · Week 3. Full copy, status and owner are in the Send plan tab.",
+  "offset": 0,
+  "order": 170,
+  "phase": "inprogram",
+  "ref": "SP7",
+  "sender": "Foundry Programs Team",
+  "source": "Programs team",
+  "sp": 7,
+  "status": "Manual now",
+  "stype": "",
+  "subject": "Week 3: Put Your Interview Insights to Work",
+  "title": "Week 3 ahead: Office Hours",
+  "track": true,
+  "trigger": "Monday morning",
+  "updatedAt": "2026-12-14T14:57:38.876Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA"
+}

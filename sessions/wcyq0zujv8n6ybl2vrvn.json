@@ -1,0 +1,34 @@
+{
+  "assets": [
+    {
+      "kind": "AI agent",
+      "label": "AI Agent: Interview Insights",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": "Bring interview notes to office hours."
+    },
+    {
+      "kind": "AI agent",
+      "label": "Customer Simulation Agent",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": ""
+    }
+  ],
+  "date": "2026-12-16",
+  "edition": "ed-2026-decjan",
+  "end": "17:00",
+  "format": "",
+  "host": "Lexi",
+  "link": "",
+  "notes": "",
+  "start": "15:00",
+  "status": "Confirmed",
+  "submission": "",
+  "suggestedBy": "Lexi",
+  "title": "Customer Discovery Office Hours",
+  "topics": "",
+  "type": "Content session",
+  "updatedAt": "2026-11-20T16:24:58.399Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 3,
+  "weekTo": 0
+}

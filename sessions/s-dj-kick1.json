@@ -1,0 +1,40 @@
+{
+  "assets": [
+    {
+      "kind": "Experience",
+      "label": "Bootcamp: Week 1 steps",
+      "url": "https://hbsfoundry.org/bootcamp",
+      "why": "Start Week 1 right after kick-off."
+    },
+    {
+      "kind": "Experience",
+      "label": "Community",
+      "url": "https://hbsfoundry.org/community",
+      "why": "Join and request access to your Pod."
+    },
+    {
+      "kind": "Other",
+      "label": "Profile · Preferences",
+      "url": "https://hbsfoundry.org/profile",
+      "why": "Pick Business or Deep Tech content."
+    }
+  ],
+  "date": "2026-12-01",
+  "edition": "ed-2026-decjan",
+  "end": "18:00",
+  "format": "Founder Foundations and Bootcamp Kick-Off",
+  "host": "Regina, Lexi",
+  "link": "",
+  "notes": "",
+  "start": "16:30",
+  "status": "Confirmed",
+  "submission": "",
+  "suggestedBy": "Regina",
+  "title": "Founder Foundations + Bootcamp Kick-Off",
+  "topics": "4:30-5:15PM - Founder Foundations (Mindset and calibration) \n5:20-6:00PM - Bootcamp Kick Off",
+  "type": "Kickoff",
+  "updatedAt": "2026-11-20T16:19:00.214Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 1,
+  "weekTo": 0
+}

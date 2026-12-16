@@ -1,0 +1,34 @@
+{
+  "assets": [
+    {
+      "kind": "Experience",
+      "label": "Pitch Simulator",
+      "url": "https://hbsfoundry.org/pitch",
+      "why": "Rehearse before the live practice."
+    },
+    {
+      "kind": "AI agent",
+      "label": "AI Agent: Pitch Deck",
+      "url": "https://hbsfoundry.org/experiences/ai-agents",
+      "why": ""
+    }
+  ],
+  "date": "2027-03-18",
+  "edition": "ed-2027-febmar",
+  "end": "17:00",
+  "format": "",
+  "host": "Lexi",
+  "link": "",
+  "notes": "Copied from December–January.",
+  "start": "15:00",
+  "status": "Tentative",
+  "submission": "",
+  "suggestedBy": "Lexi",
+  "title": "Practice Your Pitch Live with Foundry",
+  "topics": "",
+  "type": "Office hours",
+  "updatedAt": "2026-12-09T21:58:51.000Z",
+  "updatedBy": "u_BCuChvRnvvAnnpqRVa3gYA",
+  "week": 7,
+  "weekTo": 0
+}
