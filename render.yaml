@@ -5,7 +5,7 @@ services:
     name: foundry-bootcamp-calendar
     runtime: node
     plan: starter            # "free" works for a trial, but it sleeps after 15 minutes idle
-    buildCommand: npm ci
+    buildCommand: npm ci && mkdir -p seed-data && cp -r blocks editions notes ops opsdone partners sendplan sent sessions users.json seed-data/
     startCommand: npm start
     healthCheckPath: /healthz
     envVars:
