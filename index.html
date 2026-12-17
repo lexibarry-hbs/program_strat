@@ -2734,7 +2734,7 @@ R.getElementById("addSend").onclick=async()=>{
   const id="c_"+Date.now().toString(36);
   const doc={custom:true,d,wk:wkFor(d),t:"ahead",timing:"",subj:"New send",pre:"",body:"Hi [first name],\n\n",reflect:"",community:"",note:"",ctas:[],status:"Not started",owner:"",by:ME,at:Date.now()};
   const ok=await write(id,doc,null); if(!ok) return;
-  S.push({n:id,d,wk:doc.wk,t:"ahead",timing:"",subj:doc.subj,pre:"",body:doc.body,reflect:"",community:"",note:"",ctas:[],assets:[]});
+  if(!S.some(x=>x.n===nKey(id))) S.push({n:id,d,wk:doc.wk,t:"ahead",timing:"",subj:doc.subj,pre:"",body:doc.body,reflect:"",community:"",note:"",ctas:[],assets:[]});
   setFilter("all"); editing.add(id); buildCards(); const c=R.getElementById("send-"+id); if(c){c.scrollIntoView({block:"start"}); c.querySelector("[data-f=subj]")?.focus();}
 };
 R.getElementById("expandAll").onclick=()=>cards.querySelectorAll(".card:not([hidden])").forEach(c=>setOpen(c,true));
